@@ -1,0 +1,3801 @@
+{
+  "rainy-101": {
+    "snapshot": {
+      "roomId": "rainy-101",
+      "createdAt": 1796190780827,
+      "settings": {
+        "roomTitle": "کلاس طراحی معماری و وب پیشرفته",
+        "welcomeMessage": "به کلاس آنلاین b2کانکت خوش آمدید. لطفاً هنگام تدریس میکروفون خود را بسته نگه دارید و برای پرسش از دکمه دست بالا استفاده کنید.",
+        "waitingRoomEnabled": false,
+        "roomLocked": false,
+        "chatMuted": false,
+        "privateChatAllowed": true,
+        "slowModeSec": 0,
+        "layoutLocked": false,
+        "leaderboardVisible": true,
+        "isRecording": false,
+        "recordingStartedAt": null,
+        "sharedNotesAllowAll": false
+      },
+      "users": [],
+      "waitingUsers": [],
+      "attendance": [],
+      "activeLayoutId": "sharing",
+      "layouts": [
+        {
+          "id": "sharing",
+          "name": "تدریس",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 69,
+              "h": 98,
+              "zIndex": 2
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": true,
+              "x": 71,
+              "y": 1,
+              "w": 28,
+              "h": 31,
+              "zIndex": 3
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 71,
+              "y": 62,
+              "w": 28,
+              "h": 37,
+              "zIndex": 5
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 71,
+              "y": 33,
+              "w": 28,
+              "h": 28,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 32,
+              "h": 38,
+              "zIndex": 6
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "discussion",
+          "name": "گفتگو",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 68,
+              "h": 72,
+              "zIndex": 1
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 66,
+              "h": 62,
+              "zIndex": 3
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 68,
+              "y": 44,
+              "w": 31,
+              "h": 55,
+              "zIndex": 5
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 68,
+              "y": 1,
+              "w": 31,
+              "h": 42,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": true,
+              "x": 1,
+              "y": 64,
+              "w": 66,
+              "h": 35,
+              "zIndex": 2
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "collaboration",
+          "name": "همکاری",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 52,
+              "h": 62,
+              "zIndex": 2
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 30,
+              "h": 34,
+              "zIndex": 2
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 65,
+              "y": 64,
+              "w": 34,
+              "h": 35,
+              "zIndex": 6
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 28,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": true,
+              "x": 30,
+              "y": 64,
+              "w": 34,
+              "h": 35,
+              "zIndex": 5
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": true,
+              "x": 1,
+              "y": 64,
+              "w": 28,
+              "h": 35,
+              "zIndex": 4
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": true,
+              "x": 54,
+              "y": 1,
+              "w": 45,
+              "h": 62,
+              "zIndex": 3
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "quiz",
+          "name": "آزمون",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 68,
+              "h": 72,
+              "zIndex": 1
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 30,
+              "h": 34,
+              "zIndex": 2
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 64,
+              "y": 50,
+              "w": 35,
+              "h": 49,
+              "zIndex": 6
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 64,
+              "y": 1,
+              "w": 35,
+              "h": 48,
+              "zIndex": 5
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 62,
+              "h": 66,
+              "zIndex": 3
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 32,
+              "h": 38,
+              "zIndex": 6
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": true,
+              "x": 32,
+              "y": 68,
+              "w": 31,
+              "h": 31,
+              "zIndex": 2
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": true,
+              "x": 1,
+              "y": 68,
+              "w": 30,
+              "h": 31,
+              "zIndex": 4
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        }
+      ],
+      "whiteboard": {
+        "pages": [
+          {
+            "id": "page-1",
+            "title": "صفحه ۱",
+            "bg": "dark"
+          }
+        ],
+        "activePageId": "page-1",
+        "elements": [],
+        "multiUserEnabled": false,
+        "syncSlides": true
+      },
+      "publicChat": [
+        {
+          "id": "sys-1796190780827",
+          "senderId": "system",
+          "senderName": "b2کانکت",
+          "senderRole": "host",
+          "text": "اتاق کلاس با موفقیت راه‌اندازی شد. تمام ارتباطات تحت کنترل دسترسی سرور همگام‌سازی می‌شوند.",
+          "timestamp": 1796190780827,
+          "channel": "public"
+        }
+      ],
+      "pinnedMessageId": null,
+      "presenterChat": [],
+      "presenterNotes": "نکات پشت‌صحنه مدرس: این بخش فقط برای میزبان و ارائه‌دهندگان قابل مشاهده است.",
+      "qaItems": [],
+      "polls": [],
+      "activePollId": null,
+      "sharedNotes": "# یادداشت‌های جلسه\n\n- سرفصل اول: مرور مباحث کلیدی\n- تمرین‌های جلسه بعد",
+      "files": [],
+      "webLinks": [
+        {
+          "id": "link-welcome",
+          "title": "مستندات استاندارد WebRTC",
+          "url": "https://webrtc.org/",
+          "addedBy": "b2کانکت",
+          "addedAt": 1796190780827
+        }
+      ],
+      "timer": {
+        "mode": "countdown",
+        "running": false,
+        "durationMs": 300000,
+        "remainingMs": 300000,
+        "elapsedMs": 0,
+        "updatedAt": 1796190780827
+      },
+      "mediaPlayer": {
+        "url": "",
+        "title": "پخش‌کننده همگام کلاس",
+        "isPlaying": false,
+        "currentTime": 0,
+        "updatedAt": 1796190780827
+      },
+      "codePad": {
+        "language": "javascript",
+        "code": "// کد ادیتور اشتراکی b2کانکت\nfunction calculateAverage(scores) {\n  const total = scores.reduce((a, b) => a + b, 0);\n  return scores.length ? total / scores.length : 0;\n}\n",
+        "allowAllEdit": false
+      },
+      "breakout": {
+        "active": false,
+        "rooms": [],
+        "closingEndsAt": null,
+        "lastBroadcast": null
+      },
+      "bookmarks": [],
+      "activeScreenSharerId": null
+    },
+    "hostPasswordHash": null,
+    "studentPasswordHash": null,
+    "bannedIps": [],
+    "bannedFingerprints": []
+  },
+  "cls-38df65": {
+    "snapshot": {
+      "roomId": "cls-38df65",
+      "createdAt": 1796190817822,
+      "settings": {
+        "roomTitle": "کلاس طراحی معماری و وب پیشرفته",
+        "welcomeMessage": "به کلاس آنلاین b2کانکت خوش آمدید. لطفاً هنگام تدریس میکروفون خود را بسته نگه دارید و برای پرسش از دکمه دست بالا استفاده کنید.",
+        "waitingRoomEnabled": false,
+        "roomLocked": false,
+        "chatMuted": false,
+        "privateChatAllowed": true,
+        "slowModeSec": 0,
+        "layoutLocked": false,
+        "leaderboardVisible": true,
+        "isRecording": false,
+        "recordingStartedAt": null,
+        "sharedNotesAllowAll": false
+      },
+      "users": [],
+      "waitingUsers": [],
+      "attendance": [
+        {
+          "userId": "u-51a595c6",
+          "name": "استاد کاظمی",
+          "role": "host",
+          "joinedAt": 1796190817903,
+          "leftAt": 1796190842077,
+          "totalDurationMs": 24174
+        }
+      ],
+      "activeLayoutId": "sharing",
+      "layouts": [
+        {
+          "id": "sharing",
+          "name": "تدریس",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 69,
+              "h": 98,
+              "zIndex": 2
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": true,
+              "x": 71,
+              "y": 1,
+              "w": 28,
+              "h": 31,
+              "zIndex": 3
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 71,
+              "y": 62,
+              "w": 28,
+              "h": 37,
+              "zIndex": 5
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 71,
+              "y": 33,
+              "w": 28,
+              "h": 28,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 32,
+              "h": 38,
+              "zIndex": 6
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "discussion",
+          "name": "گفتگو",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 68,
+              "h": 72,
+              "zIndex": 1
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 66,
+              "h": 62,
+              "zIndex": 3
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 68,
+              "y": 44,
+              "w": 31,
+              "h": 55,
+              "zIndex": 5
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 68,
+              "y": 1,
+              "w": 31,
+              "h": 42,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": true,
+              "x": 1,
+              "y": 64,
+              "w": 66,
+              "h": 35,
+              "zIndex": 2
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "collaboration",
+          "name": "همکاری",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 52,
+              "h": 62,
+              "zIndex": 2
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 30,
+              "h": 34,
+              "zIndex": 2
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 65,
+              "y": 64,
+              "w": 34,
+              "h": 35,
+              "zIndex": 6
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 28,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": true,
+              "x": 30,
+              "y": 64,
+              "w": 34,
+              "h": 35,
+              "zIndex": 5
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": true,
+              "x": 1,
+              "y": 64,
+              "w": 28,
+              "h": 35,
+              "zIndex": 4
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": true,
+              "x": 54,
+              "y": 1,
+              "w": 45,
+              "h": 62,
+              "zIndex": 3
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "quiz",
+          "name": "آزمون",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 68,
+              "h": 72,
+              "zIndex": 1
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 30,
+              "h": 34,
+              "zIndex": 2
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 64,
+              "y": 50,
+              "w": 35,
+              "h": 49,
+              "zIndex": 6
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 64,
+              "y": 1,
+              "w": 35,
+              "h": 48,
+              "zIndex": 5
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 62,
+              "h": 66,
+              "zIndex": 3
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 32,
+              "h": 38,
+              "zIndex": 6
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": true,
+              "x": 32,
+              "y": 68,
+              "w": 31,
+              "h": 31,
+              "zIndex": 2
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": true,
+              "x": 1,
+              "y": 68,
+              "w": 30,
+              "h": 31,
+              "zIndex": 4
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        }
+      ],
+      "whiteboard": {
+        "pages": [
+          {
+            "id": "page-1",
+            "title": "صفحه ۱",
+            "bg": "dark"
+          }
+        ],
+        "activePageId": "page-1",
+        "elements": [],
+        "multiUserEnabled": false,
+        "syncSlides": true
+      },
+      "publicChat": [
+        {
+          "id": "sys-1796190817822",
+          "senderId": "system",
+          "senderName": "b2کانکت",
+          "senderRole": "host",
+          "text": "اتاق کلاس با موفقیت راه‌اندازی شد. تمام ارتباطات تحت کنترل دسترسی سرور همگام‌سازی می‌شوند.",
+          "timestamp": 1796190817822,
+          "channel": "public"
+        }
+      ],
+      "pinnedMessageId": null,
+      "presenterChat": [],
+      "presenterNotes": "نکات پشت‌صحنه مدرس: این بخش فقط برای میزبان و ارائه‌دهندگان قابل مشاهده است.",
+      "qaItems": [],
+      "polls": [],
+      "activePollId": null,
+      "sharedNotes": "# یادداشت‌های جلسه\n\n- سرفصل اول: مرور مباحث کلیدی\n- تمرین‌های جلسه بعد",
+      "files": [],
+      "webLinks": [
+        {
+          "id": "link-welcome",
+          "title": "مستندات استاندارد WebRTC",
+          "url": "https://webrtc.org/",
+          "addedBy": "b2کانکت",
+          "addedAt": 1796190817822
+        }
+      ],
+      "timer": {
+        "mode": "countdown",
+        "running": false,
+        "durationMs": 300000,
+        "remainingMs": 300000,
+        "elapsedMs": 0,
+        "updatedAt": 1796190817822
+      },
+      "mediaPlayer": {
+        "url": "",
+        "title": "پخش‌کننده همگام کلاس",
+        "isPlaying": false,
+        "currentTime": 0,
+        "updatedAt": 1796190817822
+      },
+      "codePad": {
+        "language": "javascript",
+        "code": "// کد ادیتور اشتراکی b2کانکت\nfunction calculateAverage(scores) {\n  const total = scores.reduce((a, b) => a + b, 0);\n  return scores.length ? total / scores.length : 0;\n}\n",
+        "allowAllEdit": false
+      },
+      "breakout": {
+        "active": false,
+        "rooms": [],
+        "closingEndsAt": null,
+        "lastBroadcast": null
+      },
+      "bookmarks": [],
+      "activeScreenSharerId": null
+    },
+    "hostPasswordHash": null,
+    "studentPasswordHash": null,
+    "bannedIps": [],
+    "bannedFingerprints": []
+  },
+  "cls-5226b9": {
+    "snapshot": {
+      "roomId": "cls-5226b9",
+      "createdAt": 1796190859197,
+      "settings": {
+        "roomTitle": "کلاس طراحی معماری و وب پیشرفته",
+        "welcomeMessage": "به کلاس آنلاین b2کانکت خوش آمدید. لطفاً هنگام تدریس میکروفون خود را بسته نگه دارید و برای پرسش از دکمه دست بالا استفاده کنید.",
+        "waitingRoomEnabled": false,
+        "roomLocked": false,
+        "chatMuted": false,
+        "privateChatAllowed": true,
+        "slowModeSec": 0,
+        "layoutLocked": false,
+        "leaderboardVisible": true,
+        "isRecording": false,
+        "recordingStartedAt": null,
+        "sharedNotesAllowAll": false
+      },
+      "users": [],
+      "waitingUsers": [],
+      "attendance": [
+        {
+          "userId": "u-cd4f5e73",
+          "name": "استاد کاظمی",
+          "role": "host",
+          "joinedAt": 1796190859739,
+          "leftAt": 1796190870709,
+          "totalDurationMs": 10970
+        }
+      ],
+      "activeLayoutId": "sharing",
+      "layouts": [
+        {
+          "id": "sharing",
+          "name": "تدریس",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 69,
+              "h": 98,
+              "zIndex": 2
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": true,
+              "x": 71,
+              "y": 1,
+              "w": 28,
+              "h": 31,
+              "zIndex": 3
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 71,
+              "y": 62,
+              "w": 28,
+              "h": 37,
+              "zIndex": 5
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 71,
+              "y": 33,
+              "w": 28,
+              "h": 28,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 32,
+              "h": 38,
+              "zIndex": 6
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "discussion",
+          "name": "گفتگو",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 68,
+              "h": 72,
+              "zIndex": 1
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 66,
+              "h": 62,
+              "zIndex": 3
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 68,
+              "y": 44,
+              "w": 31,
+              "h": 55,
+              "zIndex": 5
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 68,
+              "y": 1,
+              "w": 31,
+              "h": 42,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": true,
+              "x": 1,
+              "y": 64,
+              "w": 66,
+              "h": 35,
+              "zIndex": 2
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "collaboration",
+          "name": "همکاری",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 52,
+              "h": 62,
+              "zIndex": 2
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 30,
+              "h": 34,
+              "zIndex": 2
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 65,
+              "y": 64,
+              "w": 34,
+              "h": 35,
+              "zIndex": 6
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 28,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": true,
+              "x": 30,
+              "y": 64,
+              "w": 34,
+              "h": 35,
+              "zIndex": 5
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": true,
+              "x": 1,
+              "y": 64,
+              "w": 28,
+              "h": 35,
+              "zIndex": 4
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": true,
+              "x": 54,
+              "y": 1,
+              "w": 45,
+              "h": 62,
+              "zIndex": 3
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "quiz",
+          "name": "آزمون",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 68,
+              "h": 72,
+              "zIndex": 1
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 30,
+              "h": 34,
+              "zIndex": 2
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 64,
+              "y": 50,
+              "w": 35,
+              "h": 49,
+              "zIndex": 6
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 64,
+              "y": 1,
+              "w": 35,
+              "h": 48,
+              "zIndex": 5
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 62,
+              "h": 66,
+              "zIndex": 3
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 32,
+              "h": 38,
+              "zIndex": 6
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": true,
+              "x": 32,
+              "y": 68,
+              "w": 31,
+              "h": 31,
+              "zIndex": 2
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": true,
+              "x": 1,
+              "y": 68,
+              "w": 30,
+              "h": 31,
+              "zIndex": 4
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        }
+      ],
+      "whiteboard": {
+        "pages": [
+          {
+            "id": "page-1",
+            "title": "صفحه ۱",
+            "bg": "dark"
+          }
+        ],
+        "activePageId": "page-1",
+        "elements": [],
+        "multiUserEnabled": false,
+        "syncSlides": true
+      },
+      "publicChat": [
+        {
+          "id": "sys-1796190859197",
+          "senderId": "system",
+          "senderName": "b2کانکت",
+          "senderRole": "host",
+          "text": "اتاق کلاس با موفقیت راه‌اندازی شد. تمام ارتباطات تحت کنترل دسترسی سرور همگام‌سازی می‌شوند.",
+          "timestamp": 1796190859197,
+          "channel": "public"
+        }
+      ],
+      "pinnedMessageId": null,
+      "presenterChat": [],
+      "presenterNotes": "نکات پشت‌صحنه مدرس: این بخش فقط برای میزبان و ارائه‌دهندگان قابل مشاهده است.",
+      "qaItems": [],
+      "polls": [],
+      "activePollId": null,
+      "sharedNotes": "# یادداشت‌های جلسه\n\n- سرفصل اول: مرور مباحث کلیدی\n- تمرین‌های جلسه بعد",
+      "files": [],
+      "webLinks": [
+        {
+          "id": "link-welcome",
+          "title": "مستندات استاندارد WebRTC",
+          "url": "https://webrtc.org/",
+          "addedBy": "b2کانکت",
+          "addedAt": 1796190859197
+        }
+      ],
+      "timer": {
+        "mode": "countdown",
+        "running": false,
+        "durationMs": 300000,
+        "remainingMs": 300000,
+        "elapsedMs": 0,
+        "updatedAt": 1796190859197
+      },
+      "mediaPlayer": {
+        "url": "",
+        "title": "پخش‌کننده همگام کلاس",
+        "isPlaying": false,
+        "currentTime": 0,
+        "updatedAt": 1796190859197
+      },
+      "codePad": {
+        "language": "javascript",
+        "code": "// کد ادیتور اشتراکی b2کانکت\nfunction calculateAverage(scores) {\n  const total = scores.reduce((a, b) => a + b, 0);\n  return scores.length ? total / scores.length : 0;\n}\n",
+        "allowAllEdit": false
+      },
+      "breakout": {
+        "active": false,
+        "rooms": [],
+        "closingEndsAt": null,
+        "lastBroadcast": null
+      },
+      "bookmarks": [],
+      "activeScreenSharerId": null
+    },
+    "hostPasswordHash": null,
+    "studentPasswordHash": null,
+    "bannedIps": [],
+    "bannedFingerprints": []
+  },
+  "cls-9411b3": {
+    "snapshot": {
+      "roomId": "cls-9411b3",
+      "createdAt": 1796190925184,
+      "settings": {
+        "roomTitle": "کلاس طراحی معماری و وب پیشرفته",
+        "welcomeMessage": "به کلاس آنلاین b2کانکت خوش آمدید. لطفاً هنگام تدریس میکروفون خود را بسته نگه دارید و برای پرسش از دکمه دست بالا استفاده کنید.",
+        "waitingRoomEnabled": false,
+        "roomLocked": false,
+        "chatMuted": false,
+        "privateChatAllowed": true,
+        "slowModeSec": 0,
+        "layoutLocked": false,
+        "leaderboardVisible": true,
+        "isRecording": false,
+        "recordingStartedAt": null,
+        "sharedNotesAllowAll": false
+      },
+      "users": [],
+      "waitingUsers": [],
+      "attendance": [
+        {
+          "userId": "u-a53059d8",
+          "name": "استاد کاظمی",
+          "role": "host",
+          "joinedAt": 1796190927715,
+          "leftAt": null,
+          "totalDurationMs": 0
+        }
+      ],
+      "activeLayoutId": "quiz",
+      "layouts": [
+        {
+          "id": "sharing",
+          "name": "تدریس",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 69,
+              "h": 98,
+              "zIndex": 13
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": true,
+              "x": 71,
+              "y": 1,
+              "w": 28,
+              "h": 31,
+              "zIndex": 3
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 71,
+              "y": 62,
+              "w": 28,
+              "h": 37,
+              "zIndex": 14
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 71,
+              "y": 33,
+              "w": 28,
+              "h": 28,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 32,
+              "h": 38,
+              "zIndex": 6
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "discussion",
+          "name": "گفتگو",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 68,
+              "h": 72,
+              "zIndex": 1
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 66,
+              "h": 62,
+              "zIndex": 3
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 68,
+              "y": 44,
+              "w": 31,
+              "h": 55,
+              "zIndex": 5
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 68,
+              "y": 1,
+              "w": 31,
+              "h": 42,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": true,
+              "x": 1,
+              "y": 64,
+              "w": 66,
+              "h": 35,
+              "zIndex": 2
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "collaboration",
+          "name": "همکاری",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 52,
+              "h": 62,
+              "zIndex": 2
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 30,
+              "h": 34,
+              "zIndex": 2
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 65,
+              "y": 64,
+              "w": 34,
+              "h": 35,
+              "zIndex": 6
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 28,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": true,
+              "x": 30,
+              "y": 64,
+              "w": 34,
+              "h": 35,
+              "zIndex": 5
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": true,
+              "x": 1,
+              "y": 64,
+              "w": 28,
+              "h": 35,
+              "zIndex": 4
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": true,
+              "x": 54,
+              "y": 1,
+              "w": 45,
+              "h": 62,
+              "zIndex": 3
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "quiz",
+          "name": "آزمون",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 68,
+              "h": 72,
+              "zIndex": 1
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 30,
+              "h": 34,
+              "zIndex": 2
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 64,
+              "y": 50,
+              "w": 35,
+              "h": 49,
+              "zIndex": 6
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 64,
+              "y": 1,
+              "w": 35,
+              "h": 48,
+              "zIndex": 5
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 62,
+              "h": 66,
+              "zIndex": 13
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 32,
+              "h": 38,
+              "zIndex": 6
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": true,
+              "x": 32,
+              "y": 68,
+              "w": 31,
+              "h": 31,
+              "zIndex": 2
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": true,
+              "x": 1,
+              "y": 68,
+              "w": 30,
+              "h": 31,
+              "zIndex": 4
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        }
+      ],
+      "whiteboard": {
+        "pages": [
+          {
+            "id": "page-1",
+            "title": "صفحه ۱",
+            "bg": "dark"
+          }
+        ],
+        "activePageId": "page-1",
+        "elements": [
+          {
+            "id": "el-1796190930562-jesf",
+            "pageId": "page-1",
+            "authorId": "u-a53059d8",
+            "authorName": "استاد کاظمی",
+            "tool": "pen",
+            "color": "#D4A373",
+            "width": 3,
+            "opacity": 1,
+            "points": [
+              {
+                "x": 166.4984248501067,
+                "y": 166.78027446840596
+              },
+              {
+                "x": 217.37295061142916,
+                "y": 187.62780877695673
+              },
+              {
+                "x": 268.2474552013821,
+                "y": 208.47534308550746
+              },
+              {
+                "x": 319.1219809627045,
+                "y": 229.32287739405822
+              },
+              {
+                "x": 369.9964855526574,
+                "y": 250.17041170260896
+              },
+              {
+                "x": 420.8710324853495,
+                "y": 271.0179460111597
+              },
+              {
+                "x": 471.7455370753023,
+                "y": 291.86548031971046
+              },
+              {
+                "x": 513.370143287829,
+                "y": 275.6507455511989
+              },
+              {
+                "x": 554.9947495003557,
+                "y": 259.43596836827027
+              },
+              {
+                "x": 596.6193557128823,
+                "y": 243.22123359975873
+              },
+              {
+                "x": 638.243961925409,
+                "y": 227.00649883124717
+              },
+              {
+                "x": 679.8685681379357,
+                "y": 210.79172164831851
+              },
+              {
+                "x": 721.4931743504624,
+                "y": 194.57698687980695
+              }
+            ],
+            "createdAt": 1796190930562
+          }
+        ],
+        "multiUserEnabled": false,
+        "syncSlides": true
+      },
+      "publicChat": [
+        {
+          "id": "sys-1796190925184",
+          "senderId": "system",
+          "senderName": "b2کانکت",
+          "senderRole": "host",
+          "text": "اتاق کلاس با موفقیت راه‌اندازی شد. تمام ارتباطات تحت کنترل دسترسی سرور همگام‌سازی می‌شوند.",
+          "timestamp": 1796190925184,
+          "channel": "public"
+        },
+        {
+          "id": "msg-fb7a643e",
+          "senderId": "u-a53059d8",
+          "senderName": "استاد کاظمی",
+          "senderRole": "host",
+          "text": "سلام به همه! فرمول امروز: $\\frac{x^2 + 1}{\\pi}$ و کد `const ok = true;`",
+          "timestamp": 1796190930717,
+          "channel": "public"
+        }
+      ],
+      "pinnedMessageId": null,
+      "presenterChat": [],
+      "presenterNotes": "نکات پشت‌صحنه مدرس: این بخش فقط برای میزبان و ارائه‌دهندگان قابل مشاهده است.",
+      "qaItems": [],
+      "polls": [
+        {
+          "id": "poll-7d4226f5",
+          "question": "کدام قابلیت b2کانکت کاربردی‌تر است؟",
+          "type": "single",
+          "isQuiz": false,
+          "options": [
+            {
+              "id": "opt-1",
+              "text": "گزینه اول",
+              "isCorrect": true
+            },
+            {
+              "id": "opt-2",
+              "text": "گزینه دوم",
+              "isCorrect": false
+            }
+          ],
+          "votes": {
+            "u-a53059d8": [
+              "opt-1"
+            ]
+          },
+          "broadcastResults": false,
+          "isOpen": true,
+          "durationSec": null,
+          "endsAt": null,
+          "createdAt": 1796190946181
+        }
+      ],
+      "activePollId": "poll-7d4226f5",
+      "sharedNotes": "# یادداشت‌های جلسه\n\n- سرفصل اول: مرور مباحث کلیدی\n- تمرین‌های جلسه بعد",
+      "files": [],
+      "webLinks": [
+        {
+          "id": "link-welcome",
+          "title": "مستندات استاندارد WebRTC",
+          "url": "https://webrtc.org/",
+          "addedBy": "b2کانکت",
+          "addedAt": 1796190925184
+        }
+      ],
+      "timer": {
+        "mode": "countdown",
+        "running": false,
+        "durationMs": 300000,
+        "remainingMs": 300000,
+        "elapsedMs": 0,
+        "updatedAt": 1796190925184
+      },
+      "mediaPlayer": {
+        "url": "",
+        "title": "پخش‌کننده همگام کلاس",
+        "isPlaying": false,
+        "currentTime": 0,
+        "updatedAt": 1796190925184
+      },
+      "codePad": {
+        "language": "javascript",
+        "code": "// کد ادیتور اشتراکی b2کانکت\nfunction calculateAverage(scores) {\n  const total = scores.reduce((a, b) => a + b, 0);\n  return scores.length ? total / scores.length : 0;\n}\n",
+        "allowAllEdit": false
+      },
+      "breakout": {
+        "active": false,
+        "rooms": [],
+        "closingEndsAt": null,
+        "lastBroadcast": null
+      },
+      "bookmarks": [],
+      "activeScreenSharerId": null
+    },
+    "hostPasswordHash": null,
+    "studentPasswordHash": null,
+    "bannedIps": [],
+    "bannedFingerprints": []
+  },
+  "cls-74fd03": {
+    "snapshot": {
+      "roomId": "cls-74fd03",
+      "createdAt": 1796191340353,
+      "settings": {
+        "roomTitle": "کلاس طراحی معماری و وب پیشرفته",
+        "welcomeMessage": "به کلاس آنلاین b2کانکت خوش آمدید. لطفاً هنگام تدریس میکروفون خود را بسته نگه دارید و برای پرسش از دکمه دست بالا استفاده کنید.",
+        "waitingRoomEnabled": false,
+        "roomLocked": false,
+        "chatMuted": false,
+        "privateChatAllowed": true,
+        "slowModeSec": 0,
+        "layoutLocked": false,
+        "leaderboardVisible": true,
+        "isRecording": false,
+        "recordingStartedAt": null,
+        "sharedNotesAllowAll": false
+      },
+      "users": [],
+      "waitingUsers": [],
+      "attendance": [
+        {
+          "userId": "u-cae43d51",
+          "name": "استاد کاظمی",
+          "role": "host",
+          "joinedAt": 1796191341951,
+          "leftAt": null,
+          "totalDurationMs": 0
+        }
+      ],
+      "activeLayoutId": "sharing",
+      "layouts": [
+        {
+          "id": "sharing",
+          "name": "تدریس",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 69,
+              "h": 98,
+              "zIndex": 2
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": true,
+              "x": 71,
+              "y": 1,
+              "w": 28,
+              "h": 31,
+              "zIndex": 3
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 71,
+              "y": 62,
+              "w": 28,
+              "h": 37,
+              "zIndex": 13
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 71,
+              "y": 33,
+              "w": 28,
+              "h": 28,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 32,
+              "h": 38,
+              "zIndex": 6
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "discussion",
+          "name": "گفتگو",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 68,
+              "h": 72,
+              "zIndex": 1
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 66,
+              "h": 62,
+              "zIndex": 3
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 68,
+              "y": 44,
+              "w": 31,
+              "h": 55,
+              "zIndex": 5
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 68,
+              "y": 1,
+              "w": 31,
+              "h": 42,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": true,
+              "x": 1,
+              "y": 64,
+              "w": 66,
+              "h": 35,
+              "zIndex": 2
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "collaboration",
+          "name": "همکاری",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 52,
+              "h": 62,
+              "zIndex": 2
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 30,
+              "h": 34,
+              "zIndex": 2
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 65,
+              "y": 64,
+              "w": 34,
+              "h": 35,
+              "zIndex": 6
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 28,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": true,
+              "x": 30,
+              "y": 64,
+              "w": 34,
+              "h": 35,
+              "zIndex": 5
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": true,
+              "x": 1,
+              "y": 64,
+              "w": 28,
+              "h": 35,
+              "zIndex": 4
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": true,
+              "x": 54,
+              "y": 1,
+              "w": 45,
+              "h": 62,
+              "zIndex": 3
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "quiz",
+          "name": "آزمون",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 68,
+              "h": 72,
+              "zIndex": 1
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 30,
+              "h": 34,
+              "zIndex": 2
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 64,
+              "y": 50,
+              "w": 35,
+              "h": 49,
+              "zIndex": 6
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 64,
+              "y": 1,
+              "w": 35,
+              "h": 48,
+              "zIndex": 5
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 62,
+              "h": 66,
+              "zIndex": 3
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 32,
+              "h": 38,
+              "zIndex": 6
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": true,
+              "x": 32,
+              "y": 68,
+              "w": 31,
+              "h": 31,
+              "zIndex": 2
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": true,
+              "x": 1,
+              "y": 68,
+              "w": 30,
+              "h": 31,
+              "zIndex": 4
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        }
+      ],
+      "whiteboard": {
+        "pages": [
+          {
+            "id": "page-1",
+            "title": "صفحه ۱",
+            "bg": "dark"
+          }
+        ],
+        "activePageId": "page-1",
+        "elements": [],
+        "multiUserEnabled": false,
+        "syncSlides": true
+      },
+      "publicChat": [
+        {
+          "id": "sys-1796191340353",
+          "senderId": "system",
+          "senderName": "b2کانکت",
+          "senderRole": "host",
+          "text": "اتاق کلاس با موفقیت راه‌اندازی شد. تمام ارتباطات تحت کنترل دسترسی سرور همگام‌سازی می‌شوند.",
+          "timestamp": 1796191340353,
+          "channel": "public"
+        },
+        {
+          "id": "msg-31ef793d",
+          "senderId": "u-cae43d51",
+          "senderName": "استاد کاظمی",
+          "senderRole": "host",
+          "text": "تست اتصال سوکت بدون خطا",
+          "timestamp": 1796191344718,
+          "channel": "public"
+        }
+      ],
+      "pinnedMessageId": null,
+      "presenterChat": [],
+      "presenterNotes": "نکات پشت‌صحنه مدرس: این بخش فقط برای میزبان و ارائه‌دهندگان قابل مشاهده است.",
+      "qaItems": [],
+      "polls": [],
+      "activePollId": null,
+      "sharedNotes": "# یادداشت‌های جلسه\n\n- سرفصل اول: مرور مباحث کلیدی\n- تمرین‌های جلسه بعد",
+      "files": [],
+      "webLinks": [
+        {
+          "id": "link-welcome",
+          "title": "مستندات استاندارد WebRTC",
+          "url": "https://webrtc.org/",
+          "addedBy": "b2کانکت",
+          "addedAt": 1796191340353
+        }
+      ],
+      "timer": {
+        "mode": "countdown",
+        "running": false,
+        "durationMs": 300000,
+        "remainingMs": 300000,
+        "elapsedMs": 0,
+        "updatedAt": 1796191340353
+      },
+      "mediaPlayer": {
+        "url": "",
+        "title": "پخش‌کننده همگام کلاس",
+        "isPlaying": false,
+        "currentTime": 0,
+        "updatedAt": 1796191340353
+      },
+      "codePad": {
+        "language": "javascript",
+        "code": "// کد ادیتور اشتراکی b2کانکت\nfunction calculateAverage(scores) {\n  const total = scores.reduce((a, b) => a + b, 0);\n  return scores.length ? total / scores.length : 0;\n}\n",
+        "allowAllEdit": false
+      },
+      "breakout": {
+        "active": false,
+        "rooms": [],
+        "closingEndsAt": null,
+        "lastBroadcast": null
+      },
+      "bookmarks": [],
+      "activeScreenSharerId": null
+    },
+    "hostPasswordHash": null,
+    "studentPasswordHash": null,
+    "bannedIps": [],
+    "bannedFingerprints": []
+  },
+  "cls-aee7df": {
+    "snapshot": {
+      "roomId": "cls-aee7df",
+      "createdAt": 1796191779463,
+      "settings": {
+        "roomTitle": "کلاس طراحی معماری و وب پیشرفته",
+        "welcomeMessage": "به کلاس آنلاین b2کانکت خوش آمدید. لطفاً هنگام تدریس میکروفون خود را بسته نگه دارید و برای پرسش از دکمه دست بالا استفاده کنید.",
+        "waitingRoomEnabled": false,
+        "roomLocked": false,
+        "chatMuted": false,
+        "privateChatAllowed": true,
+        "slowModeSec": 0,
+        "layoutLocked": false,
+        "leaderboardVisible": true,
+        "isRecording": false,
+        "recordingStartedAt": null,
+        "sharedNotesAllowAll": false
+      },
+      "users": [
+        {
+          "id": "u-8fd43080",
+          "name": "استاد کاظمی",
+          "role": "host",
+          "status": "none",
+          "handRaisedAt": null,
+          "permissions": {
+            "mic": true,
+            "cam": true,
+            "whiteboard": true,
+            "screen": true,
+            "chat": true
+          },
+          "isMicOn": false,
+          "isCamOn": false,
+          "isScreenSharing": false,
+          "points": 0,
+          "understanding": "none",
+          "joinedAt": 1796191779698,
+          "breakoutRoomId": null,
+          "online": false
+        }
+      ],
+      "waitingUsers": [],
+      "attendance": [
+        {
+          "userId": "u-8fd43080",
+          "name": "استاد کاظمی",
+          "role": "host",
+          "joinedAt": 1796191779698,
+          "leftAt": 1796191788953,
+          "totalDurationMs": 9255
+        }
+      ],
+      "activeLayoutId": "sharing",
+      "layouts": [
+        {
+          "id": "sharing",
+          "name": "تدریس",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 69,
+              "h": 98,
+              "zIndex": 2
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": true,
+              "x": 71,
+              "y": 1,
+              "w": 28,
+              "h": 31,
+              "zIndex": 3
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 71,
+              "y": 62,
+              "w": 28,
+              "h": 37,
+              "zIndex": 5
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 71,
+              "y": 33,
+              "w": 28,
+              "h": 28,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 32,
+              "h": 38,
+              "zIndex": 6
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "discussion",
+          "name": "گفتگو",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 68,
+              "h": 72,
+              "zIndex": 1
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 66,
+              "h": 62,
+              "zIndex": 3
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 68,
+              "y": 44,
+              "w": 31,
+              "h": 55,
+              "zIndex": 5
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 68,
+              "y": 1,
+              "w": 31,
+              "h": 42,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": true,
+              "x": 1,
+              "y": 64,
+              "w": 66,
+              "h": 35,
+              "zIndex": 2
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "collaboration",
+          "name": "همکاری",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 52,
+              "h": 62,
+              "zIndex": 2
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 30,
+              "h": 34,
+              "zIndex": 2
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 65,
+              "y": 64,
+              "w": 34,
+              "h": 35,
+              "zIndex": 6
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 28,
+              "zIndex": 4
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 34,
+              "h": 46,
+              "zIndex": 5
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": true,
+              "x": 30,
+              "y": 64,
+              "w": 34,
+              "h": 35,
+              "zIndex": 5
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": true,
+              "x": 1,
+              "y": 64,
+              "w": 28,
+              "h": 35,
+              "zIndex": 4
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 28,
+              "h": 30,
+              "zIndex": 8
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 26,
+              "h": 26,
+              "zIndex": 9
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": true,
+              "x": 54,
+              "y": 1,
+              "w": 45,
+              "h": 62,
+              "zIndex": 3
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        },
+        {
+          "id": "quiz",
+          "name": "آزمون",
+          "pods": {
+            "whiteboard": {
+              "id": "whiteboard",
+              "title": "تخته سفید و اسلاید",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 68,
+              "h": 72,
+              "zIndex": 1
+            },
+            "video": {
+              "id": "video",
+              "title": "وب‌کم و صدا",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 30,
+              "h": 34,
+              "zIndex": 2
+            },
+            "chat": {
+              "id": "chat",
+              "title": "گفتگو و پرسش‌وپاسخ",
+              "visible": true,
+              "x": 64,
+              "y": 50,
+              "w": 35,
+              "h": 49,
+              "zIndex": 6
+            },
+            "attendees": {
+              "id": "attendees",
+              "title": "حاضران و دسترسی‌ها",
+              "visible": true,
+              "x": 64,
+              "y": 1,
+              "w": 35,
+              "h": 48,
+              "zIndex": 5
+            },
+            "poll": {
+              "id": "poll",
+              "title": "نظرسنجی و آزمونک",
+              "visible": true,
+              "x": 1,
+              "y": 1,
+              "w": 62,
+              "h": 66,
+              "zIndex": 3
+            },
+            "notes": {
+              "id": "notes",
+              "title": "یادداشت مشترک",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 32,
+              "h": 38,
+              "zIndex": 6
+            },
+            "files": {
+              "id": "files",
+              "title": "فایل‌ها و جزوات",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 30,
+              "h": 34,
+              "zIndex": 7
+            },
+            "weblinks": {
+              "id": "weblinks",
+              "title": "لینک‌های درسی",
+              "visible": true,
+              "x": 32,
+              "y": 68,
+              "w": 31,
+              "h": 31,
+              "zIndex": 2
+            },
+            "timer": {
+              "id": "timer",
+              "title": "تایمر و کرنومتر",
+              "visible": true,
+              "x": 1,
+              "y": 68,
+              "w": 30,
+              "h": 31,
+              "zIndex": 4
+            },
+            "codemath": {
+              "id": "codemath",
+              "title": "کد ادیتور و فرمول‌نویس",
+              "visible": false,
+              "x": 10,
+              "y": 8,
+              "w": 46,
+              "h": 52,
+              "zIndex": 10
+            },
+            "media": {
+              "id": "media",
+              "title": "پخش مدیای همگام",
+              "visible": false,
+              "x": 24,
+              "y": 18,
+              "w": 42,
+              "h": 46,
+              "zIndex": 11
+            },
+            "breakout": {
+              "id": "breakout",
+              "title": "اتاق‌های گروهی",
+              "visible": false,
+              "x": 38,
+              "y": 28,
+              "w": 38,
+              "h": 50,
+              "zIndex": 12
+            }
+          }
+        }
+      ],
+      "whiteboard": {
+        "pages": [
+          {
+            "id": "page-1",
+            "title": "صفحه ۱",
+            "bg": "dark"
+          }
+        ],
+        "activePageId": "page-1",
+        "elements": [],
+        "multiUserEnabled": false,
+        "syncSlides": true
+      },
+      "publicChat": [
+        {
+          "id": "sys-1796191779463",
+          "senderId": "system",
+          "senderName": "b2کانکت",
+          "senderRole": "host",
+          "text": "اتاق کلاس با موفقیت راه‌اندازی شد. تمام ارتباطات تحت کنترل دسترسی سرور همگام‌سازی می‌شوند.",
+          "timestamp": 1796191779463,
+          "channel": "public"
+        }
+      ],
+      "pinnedMessageId": null,
+      "presenterChat": [],
+      "presenterNotes": "نکات پشت‌صحنه مدرس: این بخش فقط برای میزبان و ارائه‌دهندگان قابل مشاهده است.",
+      "qaItems": [],
+      "polls": [],
+      "activePollId": null,
+      "sharedNotes": "# یادداشت‌های جلسه\n\n- سرفصل اول: مرور مباحث کلیدی\n- تمرین‌های جلسه بعد",
+      "files": [],
+      "webLinks": [
+        {
+          "id": "link-welcome",
+          "title": "مستندات استاندارد WebRTC",
+          "url": "https://webrtc.org/",
+          "addedBy": "b2کانکت",
+          "addedAt": 1796191779463
+        }
+      ],
+      "timer": {
+        "mode": "countdown",
+        "running": false,
+        "durationMs": 300000,
+        "remainingMs": 300000,
+        "elapsedMs": 0,
+        "updatedAt": 1796191779463
+      },
+      "mediaPlayer": {
+        "url": "",
+        "title": "پخش‌کننده همگام کلاس",
+        "isPlaying": false,
+        "currentTime": 0,
+        "updatedAt": 1796191779463
+      },
+      "codePad": {
+        "language": "javascript",
+        "code": "// کد ادیتور اشتراکی b2کانکت\nfunction calculateAverage(scores) {\n  const total = scores.reduce((a, b) => a + b, 0);\n  return scores.length ? total / scores.length : 0;\n}\n",
+        "allowAllEdit": false
+      },
+      "breakout": {
+        "active": false,
+        "rooms": [],
+        "closingEndsAt": null,
+        "lastBroadcast": null
+      },
+      "bookmarks": [],
+      "activeScreenSharerId": null
+    },
+    "hostPasswordHash": null,
+    "studentPasswordHash": null,
+    "bannedIps": [],
+    "bannedFingerprints": []
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "b2کانکت (B2Connect)",
+  "description": "پلتفرم جامع و پادمحور کلاس آنلاین و تدریس مجازی با تم پاییز بارونی اسپرسو، موتور WebRTC و تخته سفید برداری هوشمند",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

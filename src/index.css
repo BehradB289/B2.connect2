@@ -1,0 +1,113 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-espresso: #140E0B;
+    --bg-espresso-alt: #1C1410;
+    --surface-mocha: rgba(38, 27, 22, 0.72);
+    --surface-mocha-solid: #261B16;
+    --border-caramel: rgba(212, 163, 115, 0.16);
+    --accent-caramel: #D4A373;
+    --accent-amber: #C68B59;
+    --accent-cinnamon: #8C5A3C;
+    --text-cream: #F5EBE0;
+    --text-sand: #B8A69B;
+    --status-olive: #6B9080;
+    --status-burgundy: #B54848;
+    --status-gold: #E09F3E;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(155deg, #140E0B 0%, #1C1410 55%, #150F0C 100%);
+    color: #F5EBE0;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+/* Frosted Mocha Glass surface */
+.mocha-glass {
+  background: rgba(38, 27, 22, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 163, 115, 0.16);
+}
+
+.lite-mode .mocha-glass {
+  background: #231914;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.mocha-panel {
+  background: rgba(28, 20, 16, 0.88);
+  border: 1px solid rgba(212, 163, 115, 0.15);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle espresso scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(20, 14, 11, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 163, 115, 0.25);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 163, 115, 0.45);
+}
+
+/* Floating reaction animation */
+@keyframes floatUpFade {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.85);
+  }
+  18% {
+    opacity: 1;
+    transform: translateY(0px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-130px) scale(1.08);
+  }
+}
+
+.animate-float-reaction {
+  animation: floatUpFade 2.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-reaction {
+    animation-duration: 0.4s;
+  }
+}
+
+/* Focus ring accessibility */
+:focus-visible {
+  outline: 2px solid #D4A373;
+  outline-offset: 2px;
+}
